@@ -1,5 +1,6 @@
 # System Antrian
 <img width="683" height="383" alt="Screenshot 2026-12-24 191117" src="https://github.com/user-attachments/assets/a0e881ac-e2e0-4300-844d-55d7ac88b6bc" />
+
 # Sistem Antrian Online
 
 **Sistem Antrian Online** merupakan aplikasi berbasis web yang dirancang untuk membantu pengelolaan dan pemantauan antrean secara digital. Aplikasi ini menyediakan dashboard untuk melihat statistik antrean, menu pendaftaran, pemanggilan antrean, tampilan layar antrean, serta riwayat pelayanan.
